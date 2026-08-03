@@ -1,0 +1,8 @@
+{
+  "name": "Tapasya Tracker",
+  "description": "Comprehensive daily timetable, countdown timer, study streak, XP gamification, and Tapasya focus score tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
